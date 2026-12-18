@@ -1,0 +1,93 @@
+{
+  "selected_model": "small",
+  "run_id": "09846d4007d649eab901fa399bfcc444",
+  "backend": "tensorflow",
+  "dataset_sha256": "1f3f83c0d8485ae9148061389d19628607e3f5660e3d6f40ec9102fb398bb12f",
+  "train_n": 147,
+  "validation_n": 31,
+  "test_n": 32,
+  "test_accuracy": 0.8125,
+  "test_loss": 0.4149458110332489,
+  "test_macro_f1": 0.808902691511387,
+  "baseline_val_macro_f1": 0.9349206349206348,
+  "classification_report": {
+    "Kama": {
+      "precision": 0.7,
+      "recall": 0.7,
+      "f1-score": 0.7,
+      "support": 10.0
+    },
+    "Rosa": {
+      "precision": 0.9,
+      "recall": 0.8181818181818182,
+      "f1-score": 0.8571428571428571,
+      "support": 11.0
+    },
+    "Canadian": {
+      "precision": 0.8333333333333334,
+      "recall": 0.9090909090909091,
+      "f1-score": 0.8695652173913043,
+      "support": 11.0
+    },
+    "accuracy": 0.8125,
+    "macro avg": {
+      "precision": 0.8111111111111112,
+      "recall": 0.8090909090909091,
+      "f1-score": 0.808902691511387,
+      "support": 32.0
+    },
+    "weighted avg": {
+      "precision": 0.8145833333333333,
+      "recall": 0.8125,
+      "f1-score": 0.8123059006211181,
+      "support": 32.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      7,
+      1,
+      2
+    ],
+    [
+      2,
+      9,
+      0
+    ],
+    [
+      1,
+      0,
+      10
+    ]
+  ],
+  "feature_ranges": {
+    "area": [
+      10.59,
+      21.18
+    ],
+    "perimeter": [
+      12.41,
+      17.23
+    ],
+    "compactness": [
+      0.8081,
+      0.9183
+    ],
+    "kernel_length": [
+      4.899,
+      6.675
+    ],
+    "kernel_width": [
+      2.63,
+      4.033
+    ],
+    "asymmetry": [
+      0.7651,
+      8.456
+    ],
+    "groove_length": [
+      4.605,
+      6.55
+    ]
+  }
+}
